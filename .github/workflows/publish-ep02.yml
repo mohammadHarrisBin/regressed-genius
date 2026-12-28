@@ -18,7 +18,7 @@ jobs:
       - name: Fetch and extract Episode 02 files
         run: |
           set -euo pipefail
-          curl -fsSL "https://tmpfiles.org/dl/w1An81EQyrVa/episode-02-publish.tgz" -o /tmp/ep02.tgz
+          curl -fsSL "https://tmpfiles.org/dl/1798476883.a5acc52dfa652349/w1An81EQyrVa/episode-02-publish.tgz" -o /tmp/ep02.tgz
           tar -xzf /tmp/ep02.tgz -C .
           ls -la episode-02.html series.html story/episode-02.md
       - name: Commit and push
