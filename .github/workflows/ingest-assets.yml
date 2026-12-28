@@ -18,16 +18,15 @@ jobs:
         with:
           ref: main
 
-      - name: Download and extract the Episode 01 bundle
+      - name: Download and extract the screenshot bundle
         run: |
           set -euo pipefail
-          URL="https://tmpfiles.org/dl/1798454003.6d45b8386ce0eb1e/wjAH8AYxep67/sb-assets.tar.gz"
-          curl -fsSL -A "Mozilla/5.0" "$URL" -o /tmp/assets.tar.gz
-          tar -xzf /tmp/assets.tar.gz -C .
-          ls -la
-          ls -la assets/panels | head
+          URL="https://tmpfiles.org/dl/1798454161.81a89aa1f5fb566f/wfAX8BYAnC0Y/sb-shots.tar.gz"
+          curl -fsSL -A "Mozilla/5.0" "$URL" -o /tmp/shots.tar.gz
+          tar -xzf /tmp/shots.tar.gz -C .
+          ls -la docs/screenshots
 
-      - name: Commit the bundle to main
+      - name: Commit the screenshots to main
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
@@ -36,6 +35,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git commit -m "Publish Episode 01 site, art, story and exports"
+            git commit -m "Update README screenshots from the live site"
             git push origin HEAD:main
           fi
