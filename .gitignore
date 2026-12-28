@@ -6,3 +6,6 @@ __pycache__/
 *.pyc
 .DS_Store
 node_modules/
+
+# Working Canvas capture parts rebuilt by scripts/capture_canvas.js
+art/canvas-parts/
