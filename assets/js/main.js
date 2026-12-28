@@ -1,4 +1,4 @@
-/* SECOND BUILD — Episode 01 scroll engine. No dependencies. */
+/* SECOND BUILD — scroll engine for every episode. No dependencies. */
 (function () {
   'use strict';
 
@@ -12,6 +12,9 @@
   var railCurrent = document.getElementById('railCurrent');
   var railTitle = document.getElementById('railTitle');
   var railDrift = document.getElementById('railDrift');
+  var endLabel = document.body.getAttribute('data-episode-end') || 'END OF EPISODE 01';
+  var endDrift = document.body.getAttribute('data-end-drift') || 'red';
+  var totalPanels = panels.length ? (panels.length < 10 ? '0' + panels.length : String(panels.length)) : '12';
   var ticking = false;
 
   // Reveal panels and bubbles when they enter the viewport.
@@ -82,10 +85,10 @@
       railDrift.textContent = 'DRIFT · ' + drift.toUpperCase();
       railDrift.className = 'rail-drift ' + drift;
     } else if (railCurrent && scrollTop > maxScroll - viewportH * 0.8) {
-      railCurrent.textContent = '12';
-      railTitle.textContent = 'END OF EPISODE 01';
-      railDrift.textContent = 'DRIFT · RED';
-      railDrift.className = 'rail-drift red';
+      railCurrent.textContent = totalPanels;
+      railTitle.textContent = endLabel;
+      railDrift.textContent = 'DRIFT · ' + endDrift.toUpperCase();
+      railDrift.className = 'rail-drift ' + endDrift;
     }
   }
 

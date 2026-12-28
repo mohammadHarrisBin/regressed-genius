@@ -11,7 +11,7 @@
 | Audience | Manhwa and webtoon readers who like smart protagonists, business revenge and a dry-humoured AI partner |
 | Creator | Mohammad Harris |
 | Repository | `regressed-genius` |
-| Current episode | Episode 01 — *The Second Compile* |
+| Current episode | Episode 02 — *The Early Arrival* |
 
 ---
 
@@ -150,9 +150,13 @@ Yoon Jae-min was a burnt-out genius. He built **Halcyon Labs**, a trillion-won A
 | 4 Mar 2019, night | Jae prepares first short on Hanul Pay. | Jae studies for a quiz. | **Amber.** |
 | 5 Mar 2019, 09:04 | Jae shorts Hanul Pay on Kona Markets with ₩8.4M. | Hanul Pay crashes at 09:14. Jae loses ₩40,000 on a payment app glitch and eats instant noodles. | **Amber.** |
 | 5 Mar 2019, 09:14 | Hanul Pay network goes dark. Stock falls **19.4%** by noon (Index predicted 22%). | Crash and 22% fall. | **Amber → Red trigger.** First proven prediction, first measured drift. |
-| 5 Mar 2019, ~11:40 | Jae closes the trade: **+₩8,510,000**. | No trade. | **Amber.** |
-| 5 Mar 2019, 07:48–07:52? | Tae-ho calls Jae, eight months early. | Tae-ho does not contact Jae until November 2019. | **RED ANOMALY.** |
-| 5 Mar 2019, moments later | Tae-ho is at Jae's door. He says the name "Halcyon." | Jae invents the name "Halcyon" in 2020. | **RED ANOMALY — unresolved.** |
+| 5 Mar 2019, ~11:40 | Jae closes the trade: **+₩8,510,000** (cash: ₩16,910,000). | No trade. | **Amber.** |
+| 6 Mar 2019, 07:48 | Tae-ho calls Jae, eight months early. | Tae-ho does not contact Jae until November 2019. | **RED ANOMALY.** |
+| 6 Mar 2019, 07:52 | Tae-ho is at Jae's door with two coffees. He says the name "Halcyon" and the exact date of Jae's death (19 Nov 2026). | Jae invents the name "Halcyon" in 2020. | **RED ANOMALY — unresolved.** |
+| 6 Mar 2019, 07:55 | Inside, Tae-ho claims he woke on his dorm floor three days earlier with full memories of the first life. | Tae-ho shows no sign of regression. | **RED ANOMALY.** QUILL's Index lists one traveler only. |
+| 6 Mar 2019, ~08:05 | Jae tests Tae-ho: he recites Hanul Pay's 22% fall and the 5× short, from the old timeline. This timeline fell 19.4%. | No such conversation. | **RED ANOMALY.** Tae-ho quotes QUILL's original Index, not the current timeline. |
+| 6 Mar 2019, ~08:15 | Jae accepts Tae-ho as a partner under four rules: no access to the name Halcyon, the code, the money, or independent decisions. They shake hands. | No partnership until 2021. | **Red/Amber.** A major change, deliberately chosen. |
+| 6 Mar 2019, ~08:20 | Tae-ho looks back from the door and says: "Tell your bird I said hello." | No one but Jae knows QUILL exists. | **RED ANOMALY — unresolved.** QUILL's existence may be exposed. |
 
 > **Drift colour key:** Green = Index stable. Amber = small changes; Index mostly reliable. Red = Index unreliable or an event has moved in a way QUILL cannot explain.
 
@@ -162,7 +166,8 @@ Yoon Jae-min was a burnt-out genius. He built **Halcyon Labs**, a trillion-won A
 
 | Ep. | Title | Status | Panels | Summary | New canon / drift | Exports |
 |---|---|---|---|---|---|---|
-| 01 | **The Second Compile** | Published | 12 | 2026: Jae is voted out of Halcyon; his brakes fail. He wakes on 4 March 2019, aged 22. QUILL appears, proves itself with the Hanul Pay short, and Jae doubles his ₩8.4M. Then Tae-ho calls eight months early and arrives at the door saying "Halcyon." | QUILL's rules, first trade (+₩8,510,000), Hanul Pay drop 19.4%, Tae-ho's early call and knowledge of "Halcyon." | `exports/episode-01-full.jpg`, `exports/episode-01-carousel-1.jpg` … `-4.jpg` |
+| 01 | **The Second Compile** | Published | 12 | 2026: Jae is voted out of Halcyon; his brakes fail. He wakes on 4 March 2019, aged 22. QUILL appears, proves itself with the Hanul Pay short, and Jae doubles his ₩8.4M. Then Tae-ho calls eight months early and arrives at the door saying "Halcyon." | QUILL's rules, first trade (+₩8,510,000), Hanul Pay drop 19.4%, Tae-ho's early call and knowledge of "Halcyon." | `exports/episode-01-full.jpg`, `exports/episode-01-carousel-1.jpg` … `-4.jpg`, `exports/webtoon-canvas/001.jpg` … `011.jpg` |
+| 02 | **The Early Arrival** | Published | 12 | 6 March 2019: Tae-ho arrives at Jae's door eight months early with coffee and the date Jae dies. He claims he regressed too. Jae tests him with Hanul Pay, then makes him a partner under four strict rules. At the door, Tae-ho says: "Tell your bird I said hello." | Tae-ho claims regression; QUILL measures his numbers against the old timeline; Jae keeps his enemy close on "the Terms"; Tae-ho knows QUILL exists. Index confidence falls to 12%. Cash stays ₩16.91M. | `exports/episode-02-full.jpg`, `exports/episode-02-carousel-1.jpg` … `-4.jpg`, `exports/webtoon-canvas/episode-02/001.jpg` … `011.jpg` |
 
 ### Episode 01 asset notes
 - Art: 16:9 hook panels (1–3) + 3:4 scroll panels (4–12).
@@ -170,10 +175,18 @@ Yoon Jae-min was a burnt-out genius. He built **Halcyon Labs**, a trillion-won A
 - Site files: `index.html`, `assets/css/style.css`, `assets/js/main.js`.
 - Panels: `assets/panels/p01.webp` … `p12.webp`.
 
+### Episode 02 asset notes
+- Art: 16:9 hook panels (1–3) + 3:4 scroll panels (4–12), same locked model sheet and style. Panels 11–12 are recoloured restagings of the Episode 01 doorway and anomaly art (the image generator was unavailable), so Jae, Tae-ho and QUILL stay on-model.
+- Script: [`story/episode-02.md`](episode-02.md).
+- Site files: `episode-02.html`, `series.html`, shared `assets/css/style.css`, `assets/js/main.js`.
+- Panels: `assets/panels/episode-02/p01.webp` … `p12.webp`.
+- Canvas slices: `exports/webtoon-canvas/episode-02/001.jpg` … `011.jpg`.
+- Timeline note: the early call and door visit are dated **6 March 2019, 07:48–07:52**, the morning after the Hanul Pay trade. This matches Episode 01 panel 10 (trade closed 5 March at 11:40) and panel 11's "07:48 · 8 months early" call.
+
 ### Template for the next episode (copy into the log)
 
 ```
-| 02 | **Title** | Draft / Published | N | One-sentence summary. | New facts, promises, drift changes. | Export paths. |
+| 03 | **War Chest** | Draft / Published | N | One-sentence summary. | New facts, promises, drift changes. | Export paths. |
 ```
 
 ---

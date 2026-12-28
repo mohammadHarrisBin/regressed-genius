@@ -1,0 +1,54 @@
+const { chromium: pw } = require('playwright-core');
+const chromium = require('@sparticuz/chromium').default;
+const fs = require('fs');
+const path = require('path');
+
+// Capture Episode 02 panels at exactly 800 px wide for WEBTOON Canvas.
+// Viewport 400 CSS px at deviceScaleFactor 2 keeps lettering proportional.
+(async () => {
+  const outDir = process.env.CANVAS_PARTS_DIR || path.join(__dirname, '..', 'art', 'canvas-parts', 'episode-02');
+  fs.mkdirSync(outDir, { recursive: true });
+  const browser = await pw.launch({
+    executablePath: await chromium.executablePath(),
+    args: chromium.args,
+    headless: true,
+  });
+  const ctx = await browser.newContext({ viewport: { width: 400, height: 900 }, deviceScaleFactor: 2 });
+  const page = await ctx.newPage();
+  const logs = [];
+  page.on('console', m => {
+    if (['error', 'warning'].includes(m.type())) logs.push(m.type() + ': ' + m.text());
+  });
+  page.on('pageerror', e => logs.push('PAGEERR ' + e.message));
+  await page.goto(process.env.SITE_URL || 'http://127.0.0.1:3000/episode-02.html?export=1', { waitUntil: 'load' });
+  await page.waitForTimeout(2000);
+  await page.evaluate(() => document.fonts.ready);
+
+  const ids = Array.from({ length: 12 }, (_, i) => 'p' + String(i + 1).padStart(2, '0'));
+  for (const id of ids) {
+    await page.locator('#' + id).scrollIntoViewIfNeeded();
+    await page.waitForTimeout(180);
+  }
+  await page.locator('#next').scrollIntoViewIfNeeded();
+  await page.waitForTimeout(400);
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await page.waitForTimeout(400);
+
+  for (const id of ids) {
+    await page.locator('#' + id).scrollIntoViewIfNeeded();
+    await page.waitForTimeout(180);
+    await page.locator('#' + id).screenshot({ path: path.join(outDir, id + '.png') });
+  }
+
+  const dims = {};
+  for (const name of ids) {
+    const buf = fs.readFileSync(path.join(outDir, name + '.png'));
+    dims[name] = [buf.readUInt32BE(16), buf.readUInt32BE(20)];
+  }
+  console.log('logs', logs);
+  console.log('dims', JSON.stringify(dims));
+  await browser.close();
+})().catch(e => {
+  console.error('ERR', e);
+  process.exit(1);
+});
