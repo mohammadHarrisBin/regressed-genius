@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>SECOND BUILD — Episode 01: The Second Compile</title>
+  <meta name="description" content="SECOND BUILD is an original vertical-scroll webtoon. A burnt-out genius programmer regresses to 2019 with QUILL, an AI in his head that remembers every mistake.">
+  <meta name="theme-color" content="#050912">
+  <meta property="og:title" content="SECOND BUILD — Episode 01">
+  <meta property="og:description" content="Regressed as a genius programmer. With an AI in his head. Read Episode 01: The Second Compile.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/banner.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/BebasNeue-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Barlow-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/BarlowCondensed-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ShareTechMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <script>window.SECOND_BUILD_FONT_BASE = 'assets/fonts/';</script>
+  <script src="assets/js/fonts.js"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip" href="#comic">Skip to the episode</a>
+
+  <div class="export-cover" aria-hidden="true"><img src="assets/banner.jpg" width="1280" height="640" alt=""></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="SECOND BUILD, back to top">
+      <svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true">
+        <path d="M20 16 2 3l9 13-9 13 18-13Z" fill="currentColor" opacity=".9"/>
+        <path d="M20 16 38 3l-9 13 9 13-18-13Z" fill="#ffbd59"/>
+        <circle cx="20" cy="16" r="3.2" fill="#050912"/>
+        <circle cx="20" cy="16" r="1.5" fill="#5fe7ff"/>
+      </svg>
+      <span class="brand-text">SECOND BUILD</span>
+    </a>
+    <div class="top-meta">
+      <span class="top-ep">EP. 01</span>
+      <a class="top-link" href="https://github.com/mohammadHarrisBin/regressed-genius/blob/main/story/storyline.md" target="_blank" rel="noopener">Story bible</a>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+  </header>
+
+  <aside class="rail rail-left" aria-hidden="true">
+    <span class="rail-label">EPISODE 01</span>
+    <span class="rail-line"></span>
+    <span class="rail-count"><b id="railCurrent">01</b> / 12</span>
+    <span class="rail-title" id="railTitle">COLD OPEN</span>
+    <span class="rail-drift" id="railDrift">DRIFT · AMBER</span>
+  </aside>
+
+  <aside class="rail rail-right" aria-hidden="true">
+    <span>SCROLL</span>
+    <span class="rail-arrow" aria-hidden="true"></span>
+    <span class="rail-vertical">AN ORIGINAL WEBTOON BY MOHAMMAD HARRIS</span>
+  </aside>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="series-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> AN ORIGINAL VERTICAL WEBTOON · SEASON 1</p>
+        <h1 id="series-title"><span>SECOND</span> <em>BUILD</em></h1>
+        <p class="tagline">Regressed as a genius programmer. With an AI in his head.</p>
+      </div>
+      <div class="hero-meta">
+        <span class="ep-badge">EPISODE 01</span>
+        <span class="ep-title">THE SECOND COMPILE</span>
+        <span class="ep-detail">12 panels · about 2 minutes</span>
+      </div>
+    </section>
+
+    <div class="comic" id="comic">
+
+      <!-- PANEL 01 — COLD OPEN -->
+      <article class="panel wide p1" id="p01" data-index="1" data-title="COLD OPEN" data-drift="amber" aria-label="Panel 1: Seoul, November 2026. Jae is removed from Halcyon Labs.">
+        <div class="panel-art"><img src="assets/panels/p01.webp" width="1392" height="752" alt="Older Jae stands in heavy rain outside the Halcyon Labs glass tower at night, holding his phone as a black sedan drives away." fetchpriority="high"></div>
+        <div class="ui">
+          <div class="cap i p1-cap">
+            <span class="k">SEOUL · NOVEMBER 2026</span>
+            <p>I built a trillion-won AI company from a broken laptop. Tonight, my best friend and my investor took it from me.</p>
+          </div>
+          <div class="notif i" style="--d:.18s">
+            <div class="notif-top"><span class="notif-icon">H</span><span>HALCYON LABS</span><span class="notif-time">23:41</span></div>
+            <div class="notif-body">
+              <span class="notif-small">BOARD VOTE · 5–2</span>
+              <strong>YOU ARE REMOVED</strong>
+              <span class="notif-small">Effective immediately.</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 02 — THE BETRAYAL -->
+      <article class="panel wide p2" id="p02" data-index="2" data-title="THE BETRAYAL" data-drift="amber" aria-label="Panel 2: Tae-ho shakes hands with Chairman Seo while Jae watches through the boardroom glass.">
+        <div class="panel-art"><img src="assets/panels/p02.webp" width="1392" height="752" alt="Through a glass door, Jae watches his co-founder Tae-ho shake hands with Chairman Seo in a warm-lit boardroom." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">HALCYON LABS · BOARDROOM</span>
+            <p>My co-founder sold his vote. He didn't even look me in the eye.</p>
+          </div>
+          <div class="bub talk i" style="--d:.2s">
+            <span class="who">TAE-HO</span>
+            <p>Nothing personal, Jae. You were always better at code than people.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 03 — THE CRASH -->
+      <article class="panel wide p3" id="p03" data-index="3" data-title="THE CRASH" data-drift="amber" aria-label="Panel 3: Jae's car crashes into a highway barrier in the rain.">
+        <div class="panel-art"><img src="assets/panels/p03.webp" width="1392" height="752" alt="Jae's black sedan skids into a concrete barrier on a rain-soaked highway, glass and orange sparks flying through the air." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">11:58 PM · HAN RIVER RAMP</span>
+            <p>On the drive home, my brakes gave out.</p>
+          </div>
+          <div class="sfx i" style="--d:.16s" aria-hidden="true">KRAAK—</div>
+          <div class="sys i" style="--d:.3s">LIFE 01 — TERMINATED</div>
+        </div>
+      </article>
+
+      <div class="reboot" aria-hidden="true">
+        <span class="reboot-dot"></span>
+        <span class="reboot-text">REBOOTING</span>
+        <span class="reboot-year">2019</span>
+        <span class="reboot-bar"><i></i></span>
+      </div>
+
+      <!-- PANEL 04 — WAKE UP -->
+      <article class="panel tall p4" id="p04" data-index="4" data-title="MARCH 4, 2019" data-drift="amber" aria-label="Panel 4: Jae wakes up gasping in his old student room, seven years earlier.">
+        <div class="panel-art"><img src="assets/panels/p04.webp" width="880" height="1184" alt="Young Jae, 22, in a charcoal hoodie, shoots upright in bed in a tiny sunlit student room, eyes wide." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">MARCH 4, 2019 · 07:12</span>
+            <p>My old room. My old ceiling.</p>
+          </div>
+          <div class="bub thought i" style="--d:.18s">
+            <p>Wait… I'm alive?!</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 05 — THE DATE -->
+      <article class="panel tall p5" id="p05" data-index="5" data-title="SEVEN YEARS BACK" data-drift="amber" aria-label="Panel 5: Jae stares at the date on his old phone.">
+        <div class="panel-art"><img src="assets/panels/p05.webp" width="880" height="1184" alt="Jae sits on the edge of his bed in morning light, holding a cheap old smartphone in both hands, staring at it in disbelief." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">HANSEI UNIVERSITY · FINAL YEAR</span>
+            <p>Twenty-two years old. Broke. Seven years before Halcyon.</p>
+          </div>
+          <div class="datechip i" style="--d:.14s"><span>MON</span><b>MAR 04</b><span>2019</span></div>
+          <div class="bub thought i" style="--d:.26s">
+            <p>It wasn't a dream. I'm… back.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 06 — THE AIR LIGHTS UP -->
+      <article class="panel tall p6" id="p06" data-index="6" data-title="FIRST CONTACT" data-drift="amber" aria-label="Panel 6: QUILL, a glowing holographic hummingbird, appears in front of Jae's bed.">
+        <div class="panel-art"><img src="assets/panels/p06.webp" width="880" height="1184" alt="Jae recoils in shock as QUILL, a palm-sized cyan and gold holographic origami hummingbird, hovers in front of him with wings spread." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">07:19 · SOMETHING IN THE ROOM</span>
+            <p>Then the air lit up.</p>
+          </div>
+          <div class="sfx cyan i" style="--d:.12s" aria-hidden="true">VWMMM</div>
+          <div class="bub talk i" style="--d:.2s">
+            <span class="who">JAE</span>
+            <p>What the—?!</p>
+          </div>
+          <div class="bub quill i" style="--d:.34s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Good morning, Jae. You look less dead than expected.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 07 — QUILL -->
+      <article class="panel tall p7" id="p07" data-index="7" data-title="QUILL" data-drift="amber" aria-label="Panel 7: QUILL explains what it is.">
+        <div class="panel-art"><img src="assets/panels/p07.webp" width="880" height="1184" alt="Close-up of Jae staring in wonder at QUILL, the glowing cyan-blue holographic hummingbird hovering beside his face." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">SIX YEARS FROM NOW</span>
+            <p>QUILL. The AI I build in 2025. My final backup brought it along.</p>
+          </div>
+          <div class="bub talk i" style="--d:.16s">
+            <span class="who">JAE</span>
+            <p>A… talking bird?</p>
+          </div>
+          <div class="bub quill i" style="--d:.3s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>A once-in-a-generation system. But sure. Bird.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 08 — THE PROOF -->
+      <article class="panel tall p8" id="p08" data-index="8" data-title="THE PROOF" data-drift="green" aria-label="Panel 8: Jae tests QUILL; QUILL predicts the Hanul Pay crash.">
+        <div class="panel-art"><img src="assets/panels/p08.webp" width="880" height="1184" alt="Jae sits at his old desk with his arms crossed, skeptical, while QUILL hovers over his old laptop screen." loading="lazy"></div>
+        <div class="ui">
+          <div class="bub talk i">
+            <span class="who">JAE</span>
+            <p>Fine. Prove it. Why should I trust you?</p>
+          </div>
+          <div class="bub quill i" style="--d:.16s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Because I remember how you died. I would rather not watch it twice.</p>
+          </div>
+          <div class="bub talk i" style="--d:.3s">
+            <span class="who">JAE</span>
+            <p>Give me something useful.</p>
+          </div>
+          <div class="bub quill i" style="--d:.44s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Tomorrow, 09:14. Hanul Pay goes dark. The stock drops 22% by noon. Short it at 09:05.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 09 — THE DECISION -->
+      <article class="panel tall p9" id="p09" data-index="9" data-title="THE DECISION" data-drift="green" aria-label="Panel 9: Jae decides to make the trade and build a war chest.">
+        <div class="panel-art"><img src="assets/panels/p09.webp" width="880" height="1184" alt="Jae leans toward his old laptop with a sharp grin, typing, while QUILL spreads its glowing wings over his shoulder." loading="lazy"></div>
+        <div class="ui">
+          <div class="bub talk i">
+            <span class="who">JAE</span>
+            <p>Short at 09:05. Take profit by noon. Then we build a war chest.</p>
+          </div>
+          <div class="bub quill i" style="--d:.18s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Look at you. Planning ahead.</p>
+          </div>
+          <div class="cap cap-wide i" style="--d:.34s">
+            <p>In my first life, I trusted the wrong people. This time, I had a system that remembered every mistake.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 10 — THE FIRST TRADE -->
+      <article class="panel tall p10" id="p10" data-index="10" data-title="THE FIRST TRADE" data-drift="amber" aria-label="Panel 10: Jae's first trade doubles his money.">
+        <div class="panel-art"><img src="assets/panels/p10.webp" width="880" height="1184" alt="Next morning, Jae leans back in his chair with a calm half-smile at his old laptop, while QUILL hovers by his shoulder looking smug." loading="lazy"></div>
+        <div class="ui">
+          <div class="cap i">
+            <span class="k">NEXT MORNING · 09:14</span>
+            <p>Then Hanul Pay went dark.</p>
+          </div>
+          <div class="trade i" style="--d:.16s">
+            <div class="trade-row"><span>HANUL PAY</span><b class="down"><i class="tri" aria-hidden="true"></i>19.4%</b></div>
+            <div class="trade-row small"><span>SHORT · 5× · KONA</span><span>CLOSED 11:40</span></div>
+            <div class="trade-profit">+₩8,510,000</div>
+            <div class="trade-foot">INDEX SAID -22%. DRIFT: 2.6 PTS.</div>
+          </div>
+          <div class="bub quill i" style="--d:.32s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Don't celebrate yet.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- PANEL 11 — THE ANOMALY -->
+      <article class="panel tall p11" id="p11" data-index="11" data-title="THE ANOMALY" data-drift="red" aria-label="Panel 11: Jae's phone rings. QUILL glitches and warns that Tae-ho is calling eight months early.">
+        <div class="panel-art"><img src="assets/panels/p11.webp" width="880" height="1184" alt="Jae's phone buzzes on the desk while QUILL glitches, its glowing bird body splitting into cyan shards with flickering red seams." loading="lazy"></div>
+        <div class="ui">
+          <div class="sfx red i" aria-hidden="true">BZZZT—</div>
+          <div class="callcard i" style="--d:.12s">
+            <div class="call-top"><span class="call-pulse"></span> INCOMING CALL</div>
+            <div class="call-name">TAE-HO</div>
+            <div class="call-sub">07:48 · 8 MONTHS EARLY</div>
+          </div>
+          <div class="bub quill danger i" style="--d:.26s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Jae. In my timeline, Tae-ho does not call you for eight months.</p>
+          </div>
+          <div class="bub talk i" style="--d:.4s">
+            <span class="who">JAE</span>
+            <p>So who's calling?</p>
+          </div>
+          <div class="sys red i" style="--d:.5s">DRIFT ALERT — RED</div>
+        </div>
+      </article>
+
+      <!-- PANEL 12 — CLIFFHANGER -->
+      <article class="panel tall p12" id="p12" data-index="12" data-title="THE EARLY ARRIVAL" data-drift="red" aria-label="Panel 12: Tae-ho stands at the door and says the name Halcyon.">
+        <div class="panel-art"><img src="assets/panels/p12.webp" width="880" height="1184" alt="Jae stands in shadow at his half-open door with QUILL hovering by his shoulder. Tae-ho smiles from the bright hallway outside." loading="lazy"></div>
+        <div class="ui">
+          <div class="bub shout i">
+            <p>Jae! Let me in. I've got an idea that will change everything. It's called <strong>Halcyon.</strong></p>
+          </div>
+          <div class="bub quill danger i" style="--d:.24s">
+            <span class="who">QUILL <i class="qmark" aria-hidden="true"></i></span>
+            <p>Jae. In my timeline, you invent that name.</p>
+          </div>
+          <div class="bub thought i" style="--d:.4s">
+            <p>So this is how round two begins.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <section class="endcard reveal" id="next" aria-labelledby="next-title">
+      <p class="eyebrow"><span class="dot amber"></span> END OF EPISODE 01</p>
+      <h2 id="next-title"><span>NEXT — EPISODE 02</span>THE EARLY ARRIVAL</h2>
+      <p class="endcard-copy">Tae-ho is at the door with a name he should not know. QUILL's Index is red. Jae has one morning of profit and no time to waste.</p>
+      <div class="endcard-actions">
+        <a class="btn btn-primary" href="https://github.com/mohammadHarrisBin/regressed-genius/blob/main/story/storyline.md" target="_blank" rel="noopener">Read the series bible</a>
+        <a class="btn" href="https://github.com/mohammadHarrisBin/regressed-genius/tree/main/exports" target="_blank" rel="noopener">Download exports</a>
+      </div>
+      <div class="endcard-credit">
+        <span>SECOND BUILD</span>
+        <span>Written &amp; illustrated as an original series by Mohammad Harris.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Mohammad Harris · SECOND BUILD</span>
+    <span class="footer-links">
+      <a href="https://github.com/mohammadHarrisBin/regressed-genius" target="_blank" rel="noopener">Source &amp; story</a>
+      <a href="#top">Back to top</a>
+    </span>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top"><span class="up-arrow" aria-hidden="true"></span></button>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

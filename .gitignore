@@ -1,0 +1,8 @@
+# Working art (raw generations and browser captures are rebuilt by scripts/)
+art/raw/
+art/export/
+art/panels/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
