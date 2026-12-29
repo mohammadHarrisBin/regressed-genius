@@ -176,7 +176,7 @@ Yoon Jae-min was a burnt-out genius. He built **Halcyon Labs**, a trillion-won A
 - Panels: `assets/panels/p01.webp` … `p12.webp`.
 
 ### Episode 02 asset notes
-- Art: 16:9 hook panels (1–3) + 3:4 scroll panels (4–12), same locked model sheet and style. Panels 11–12 are recoloured restagings of the Episode 01 doorway and anomaly art (the image generator was unavailable), so Jae, Tae-ho and QUILL stay on-model.
+- Art: 16:9 hook panels (1–3) + 3:4 scroll panels (4–12), same locked model sheet and style. Panels 11–12 use new art of the doorway warning and the broken Index close-up, drawn to the same model sheet and style as panels 1–10.
 - Script: [`story/episode-02.md`](episode-02.md).
 - Site files: `episode-02.html`, `series.html`, shared `assets/css/style.css`, `assets/js/main.js`.
 - Panels: `assets/panels/episode-02/p01.webp` … `p12.webp`.
